@@ -6,9 +6,8 @@ public:
         while(i <= n/2)
         {
             if(s[i] == s[n - i - 1])
-            {
                 return i;
-            }
+            
             i++;
         }
 
